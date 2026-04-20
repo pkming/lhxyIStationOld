@@ -8,3 +8,6 @@ build/
 .DS_Store
 debug.keystore
 LHXYSD.jks
+*.apk
+app/debug/
+app/release/
