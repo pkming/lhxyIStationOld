@@ -1,0 +1,363 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">K80</string>
+
+    <string name="menu_title">MENU</string>
+    <string name="login_title">LOGIN</string>
+    <string name="line_choice_title">LINE</string>
+    <string name="sysinfo_title">SYSTEM INFO</string>
+    <string name="systemsetup_title">SYSTEM SETTING</string>
+    <string name="sitelearn_title">STATION STUDY</string>
+    <string name="filemanage_title">FILE MANAGEMENT</string>
+    <string name="voicecall_title">PHONE</string>
+    <string name="dispatchcenter_title">CONTROL CENTER</string>
+    <string name="infobrows_title">INFO</string>
+
+    <string name="line_not_tip">WITHOUT LINE~</string>
+    <string name="line_line_name">LINE NAME</string>
+    <string name="line_line_info">DIR&#160;&#160;&#160;&#160;START→END</string>
+    <string name="line_line_attribute">ATTRIBUTE</string>
+    <string name="line_line_switch_suc">CHANGE LINE SUCCESS</string>
+
+    <string name="infobrows_not_tip">WITHOUT INFO~</string>
+
+    <string name="main_newspaper_station">STATION</string>
+    <string name="main_repeat">REPEAT</string>
+    <string name="main_switch">SWITCH</string>
+    <string name="main_cease">STOP</string>
+    <string name="main_dvr">DVR</string>
+    <string name="main_dvr_value">DVR:%1$s</string>
+    <string name="main_cms_value">CMS:%1$s</string>
+    <string name="main_wifi_value">WIFI:%1$s</string>
+    <string name="main_4g_value">4G:%1$s</string>
+    <string name="main_gps_value">GPS:%1$s</string>
+    <string name="main_lan_value">NET:%1$s</string>
+    <string name="main_message_view">INFO\nVIEW</string>
+    <string name="main_scheduling_query">SCH</string>
+    <string name="main_menu">MENU</string>
+    <string name="main_speed">LIMIT</string>
+    <string name="main_velocity">SPEED</string>
+    <string name="main_no_start">NO.START</string>
+    <string name="main_no_end">NO.END</string>
+    <string name="main_no">NO.%1$s</string>
+    <string name="main_home_station">CURR:</string>
+    <string name="main_leave_for">TERM:</string>
+    <string name="main_next_station">NEXT:</string>
+    <string name="main_mittertor">MIDDLE</string>
+    <string name="main_backingup">BACK</string>
+    <string name="main_dlg_terminal_authorization">terminal authorization</string>
+    <string name="main_dlg_author_name">NAME</string>
+    <string name="main_dlg_author_name_hint">ONLY NAME</string>
+    <string name="main_dlg_author_ip">IP</string>
+    <string name="main_dlg_author_ip_vluae">39.104.66.194:8081</string>
+    <string name="main_dlg_author_ip_hint">SUCH(192.168.0.1:8080)</string>
+    <string name="main_dlg_author_user">USER</string>
+    <string name="main_dlg_author_user_hint">USER</string>
+    <string name="main_dlg_author_user_ip_tip">TERMINAL OR IP NOT NULL</string>
+    <string name="main_dlg_author_ip_errer_tip">IP ERR</string>
+    <string name="main_dlg_author_suss">SUCCESS.</string>
+    <string name="main_dlg_author_errer_tip">OVER</string>
+    <string name="main_dlg_author_ip_value">%1$s:%2$s</string>
+    <string name="main_dividing_line">DIV_LINE</string>
+    <string name="main_bus_icon">VCH_ICON</string>
+    <string name="main_speed_company">km/h</string>
+    <string name="main_paycard_tip">IMPORT SOURCE FILE!</string>
+
+    <string name="keyboard_quit">ESC</string>
+    <string name="keyboard_open_door">OPEN VIDEO</string>
+    <string name="keyboard_reversing">BACK VIDEO</string>
+    <string name="keyboard_close_video">CLOSE VIDEO</string>
+    <string name="keyboard_f1">F1</string>
+    <string name="keyboard_f2">F2</string>
+    <string name="keyboard_f3">F3</string>
+    <string name="keyboard_f4">F4</string>
+    <string name="keyboard_f5">F5</string>
+    <string name="keyboard_f6">F6</string>
+    <string name="keyboard_f7">F7</string>
+    <string name="keyboard_f8">F8</string>
+    <string name="keyboard_f9">F9</string>
+    <string name="keyboard_f0">F0</string>
+    <string name="keyboard_down">↓</string>
+    <string name="keyboard_upward">↑</string>
+    <string name="keyboard_esc">ESC</string>
+
+    <string name="dvr_keyboard_esc">ESC</string>
+    <string name="dvr_keyboard_del">DEL</string>
+    <string name="dvr_keyboard_ent">ENT</string>
+    <string name="dvr_keyboard_m">M</string>
+    <string name="dvr_keyboard_back">返&#160;&#160;回</string>
+    <string name="dvr_keyboard_number1">1</string>
+    <string name="dvr_keyboard_number2">2</string>
+    <string name="dvr_keyboard_number3">3</string>
+    <string name="dvr_keyboard_number4">4</string>
+    <string name="dvr_keyboard_number5">5</string>
+    <string name="dvr_keyboard_number6">6</string>
+    <string name="dvr_keyboard_number7">7</string>
+    <string name="dvr_keyboard_number8">8</string>
+    <string name="dvr_keyboard_number9">9</string>
+    <string name="dvr_keyboard_number0">0</string>
+    <string name="dvr_keyboard_left">←</string>
+    <string name="dvr_keyboard_right">→</string>
+    <string name="dvr_keyboard_down">↓</string>
+    <string name="dvr_keyboard_upward">↑</string>
+
+    <string name="main_line_en">SER.%1$s</string>
+    <string name="main_driver">DRIVER：\n%1$s</string>
+    <string name="main_planned_time"><Data>NO.%1$s<![CDATA[ <br/>]]>TIME<![CDATA[ <br/><font color="#ffffff">%2$s</font> ]]></Data></string>
+
+    <string name="login_user_hint">USER</string>
+    <string name="login_user">USER</string>
+    <string name="login_user_txt">admin</string>
+    <string name="login_pwd_hint">PASSWORD</string>
+    <string name="login_pwd">PWD</string>
+    <string name="login_but_name">LOGIN</string>
+    <string name="login_notnull_hint">ERR,NOT NULL</string>
+    <string name="login_error_hint">ERR,USER OR PWD ERR.</string>
+    <string name="login_notnull_hint1">PWD NOT NULL</string>
+    <string name="login_error_hint1">PASSWORD ERROR</string>
+
+    <string name="menu_line_selection">LINE SELECT</string>
+    <string name="menu_site_learning">STATION LEARN</string>
+    <string name="menu_file_management">FILE MANAGERMENT</string>
+    <string name="menu_system_set">SYSTEM SETTING</string>
+    <string name="menu_voice_call">CALL</string>
+    <string name="menu_dispatching_center">SCH CENTER</string>
+    <string name="menu_info_browsing">INFO</string>
+    <string name="menu_system_information">SYSTEM INFO</string>
+
+    <string name="sys_info_version">VER_INFO</string>
+    <string name="sys_info_network">NET_INFO</string>
+    <string name="sys_info_hardware_version">HARD_VER</string>
+    <string name="sys_info_software_version">SOFT_VER</string>
+    <string name="sys_info_data_version">DATABASE_VER</string>
+    <string name="sys_info_gps">GPS</string>
+    <string name="sys_info_lan">LAN</string>
+    <string name="sys_info_wifi">WIFI</string>
+    <string name="sys_info_4g">4G</string>
+    <string name="sys_info_server1">SERVER_1</string>
+    <string name="sys_info_server2">SERVER_2</string>
+
+    <string name="version_hardware">HARD_VER：%1$s</string>
+    <string name="version_software_number">DATA_VER：%1$s</string>
+    <string name="version_software_name">NAME_VER：%1$s</string>
+
+    <string name="basic_setup_newspaper">STATION</string>
+    <string name="basic_setup_network">NETWORK</string>
+    <string name="basic_setup_serial_port">EXTER</string>
+    <string name="basic_setup_tts">TTS</string>
+    <string name="basic_setup_language">LANGUAGE</string>
+    <string name="basic_setup_other">OTHER</string>
+    <string name="basic_setup_wireless">WIRELESS</string>
+
+    <string name="basic_newspaper_innervolume">IN_VOL</string>
+    <string name="basic_newspaper_outvolume">OUT_VOL</string>
+    <string name="basic_newspaper_attribute">LINE ATTRIBUTE</string>
+    <string name="basic_newspaper_attribute_open">NORMAL</string>
+    <string name="basic_newspaper_attribute_loop">CIRCLE</string>
+    <string name="basic_newspaper_attribute_anti">BACK</string>
+    <string name="basic_newspaper_angle">ANGLE</string>
+    <string name="close">CLOSE</string>
+    <string name="open">OPEN</string>
+    <string name="basic_newspaper_dialect">SPEAK LOCAL</string>
+    <string name="basic_newspaper_english">SPEAK ENGLISH</string>
+    <string name="basic_newspaper_external">OUTSIDE SOUND</string>
+    <string name="basic_newspaper_point">CLOCK</string>
+    <string name="basic_newspaper_overtone">SPEED</string>
+    <string name="basic_tts_switch">TTS_VOL</string>
+    <string name="basic_tts_shouting">MIC_VOL</string>
+    <string name="basic_tts_dispatch">SCH_VOL</string>
+
+    <string name="language_auto">AUTO</string>
+    <string name="language_cn">简体中文</string>
+    <string name="language_traditional">繁體中文</string>
+    <string name="language_en">EN</string>
+    <string name="language_ko">KO</string>
+    <string name="language_es">ES</string>
+    <string name="language_tip">PLEASE RESTART SYSTEM.</string>
+
+    <string name="file_import">IMPORT</string>
+    <string name="file_export">EXPORT</string>
+    <string name="file_udisk_upgrade">UDISK UPGRADE</string>
+    <string name="file_import_btn">IMPORT</string>
+    <string name="file_export_btn">EXPORT</string>
+    <string name="file_upgrade_btn">UPGRADE</string>
+    <string name="file_import_tip">ARE YOU SURE IMPORT?</string>
+    <string name="file_export_tip">ARE YOU SURE EXPORT?</string>
+    <string name="file_upgrade_tip">ARE YOU SURE UPGRADE APP?</string>
+    <string name="file_upgrade_find">Apk FILE：%1$s</string>
+    <string name="file_import_load_tip">IMPORT DATA,PLEASE DO NOTHING ELSE&#8230;</string>
+    <string name="file_export_load_tip">EXPORT DATA,PLEASE DO NOTHING ELSE&#8230;</string>
+    <string name="file_upgrade_load_tip">UPGRADEAPP,PLEASE DO NOTHING ELSE&#8230;</string>
+    <string name="file_import_complete_suss">IMPORT DATA SUCCESS，PULL OUT UDISK.</string>
+    <string name="file_import_complete_fail">IMPORT DATA FAIL,PLEASE TRY AGAIN！</string>
+    <string name="file_import_complete_fail1">WITHOUT FAIL！</string>
+    <string name="file_export_complete_suss">EXPORT DATA SUCCESS，PULL OUT UDISK.</string>
+    <string name="file_export_complete_fail">EXPORT DATA FAIL,PLEASE TRY AGAIN！</string>
+    <string name="file_export_complete_fail1">WITHOUT UDISK！</string>
+
+    <string name="port_port_choice">UART</string>
+    <string name="port_protocol">PROTOCOL</string>
+    <string name="port_protocol_hint">PROTOCOL</string>
+    <string name="port_number_hint">UART NO.</string>
+    <string name="port_baud">BAUD</string>
+    <string name="port_baud_hint">BAUD</string>
+    <string name="port_port2321">UART：RS232&#8211;1</string>
+    <string name="port_port2322">UART：RS232&#8211;2</string>
+    <string name="port_port485">UART：RS485</string>
+    <string name="port_send_explain">TEST DATA</string>
+    <string name="port_send">SEND</string>
+    <string name="port_send_data_type">TYPE</string>
+    <string name="port_send_hint">TEST</string>
+    <string name="port_send_but_hint">OPEN</string>
+    <string name="port_ok_tip">OK?</string>
+    <string name="port_ok">CHANGE SUCCESS！</string>
+
+    <string name="location_longitude">LON</string>
+    <string name="location_latitude">LAT</string>
+    <string name="location_speed">SPEED</string>
+    <string name="location_angle">ANGLE</string>
+
+    <string name="collection_site_learn">STATION LEARN</string>
+    <string name="collection_line">LINE</string>
+    <string name="collection_line_hint">LINE</string>
+    <string name="collection_line_wp_hint">LINE</string>
+    <string name="collection_site_name">STA NAME</string>
+    <string name="collection_order_number">NO.</string>
+    <string name="collection_number">NO.</string>
+    <string name="collection_site_name_hint">STA</string>
+    <string name="collection_site_name_wp_hint">STA</string>
+    <string name="collection_line_direction">DIR</string>
+    <string name="collection_direction_upstream">UP</string>
+    <string name="collection_direction_down">DOWN</string>
+    <string name="collection_select_direction">DIR</string>
+    <string name="collection_other">OTHER LEARN</string>
+    <string name="collection_attribute">STA ATTRIBUTE</string>
+    <string name="collection_attribute_hint">STA ATTRIBUTE</string>
+    <string name="collection_attribute_wp_hint">STA ATTRIBUTE</string>
+    <string name="collection_dlg_msg">Are you sure to learn from the site? Are you sure to modify the GPS information of the site properties?</string>
+    <string name="collection_tip">No site properties, unable to learn</string>
+    <string name="collection_tip1">No route to learn is currently found</string>
+    <string name="collection_tip2">Please select the line name first</string>
+
+    <string name="voice_call_ip">IP</string>
+    <string name="voice_call_state">STATE:</string>
+    <string name="voice_call_ip_hint">PHONE IP(SUCH AS:192.168.0.1)</string>
+    <string name="voice_call_connect_but">CONNECT</string>
+    <string name="voice_call_disconnect_txt">BREAK</string>
+
+    <string name="dispatch_center_attendance">DRIVER</string>
+    <string name="dispatch_center_dispatch">SCHEDULE</string>
+    <string name="dispatch_center_goto_signin">GOTO</string>
+    <string name="dispatch_center_gooff_signin">GOOFF</string>
+    <string name="dispatch_center_signin">SIGN</string>
+    <string name="dispatch_center_card_number">CARD NO.:</string>
+    <string name="dispatch_center_name">NAME:</string>
+    <string name="dispatch_center_operation">JION</string>
+    <string name="dispatch_center_request_charging">CHARGING</string>
+    <string name="dispatch_center_vehicle_failure">FAULT</string>
+    <string name="dispatch_center_exit_operation">EXIT</string>
+
+    <string name="wireless_setup">CLICK TO ENTER THE SYSTEM SETTING INTERFACE</string>
+
+    <string name="collection_site_gps">STATION GPS</string>
+    <string name="collection_current_gps">REAL GPS</string>
+
+    <string name="network_dispatch_platform_set">SCHEDULE SERVER</string>
+    <string name="network_long_interval">HEART</string>
+    <string name="network_long_interval_hint">HEART</string>
+    <string name="network_info_interval">INFO</string>
+    <string name="network_id">ID</string>
+    <string name="network_id_hint">ID</string>
+    <string name="network_info_interval_hint">INFO</string>
+    <string name="network_adwords_set">FILE SERVER</string>
+    <string name="network_adwords_ip">IP</string>
+    <string name="network_adwords_ip_hint">IP</string>
+    <string name="network_adwords_port">PORT</string>
+    <string name="network_adwords_port_hint">PORT</string>
+    <string name="network_adwords_interval">INTERVAL</string>
+    <string name="network_adwords_interval_hint">INTERVAL</string>
+    <string name="network_errer_tip">ERR.</string>
+    <string name="network_dialog_tip">SURE?PLEASE RESTART.</string>
+    <string name="network_dialog_ok_tip">CHANGE SUCCESS！PLEASE RESTART.</string>
+    <string name="network_adwords_user">USER</string>
+    <string name="network_adwords_user_hint">USER</string>
+    <string name="network_adwords_switch">SERVER OR NOT</string>
+    <string name="network_company">s</string>
+
+    <string name="newspaper_ok">CHANGE SUCCESS！</string>
+    <string name="newspaper_ok_tip">ARE YOU SURE TO CHANGE THE SPEAK SETTINGS？</string>
+
+    <string name="tts_ok_tip">ARE YOU SURE TO CHANGE THE TTS SETTINGS？</string>
+    <string name="tts_ok">CHANGE SUCCESS！</string>
+
+    <string name="other_ok_tip">ARE YOU SURE TO CHANGE THE SETTINGS？</string>
+
+    <string name="collection_save">SAVE</string>
+
+    <string name="paycard_fail">FAIL</string>
+    <string name="paycard_suss">SUCCESS</string>
+
+    <string name="confirm">SURE</string>
+    <string name="cancel">CANCEL</string>
+    <string name="affirm">SAVE</string>
+    <string name="restart">RESTART</string>
+    <string name="upstream">UP</string>
+    <string name="down">DOWN</string>
+    <string name="unconnected">UNCON</string>
+    <string name="connected">CON</string>
+    <string name="invalid">UNCON</string>
+    <string name="nosignal">UNCON</string>
+    <string name="effective">OK</string>
+    <string name="wtrongest">OK</string>
+    <string name="stronger">OK</string>
+    <string name="weaker">OK</string>
+    <string name="weak">OK</string>
+    <string name="notopened">NO</string>
+    <string name="undetected">NUll</string>
+    <string name="dateformat">yyyy.MM.dd. HH:mm:ss</string>
+
+    <string name="loading">Loading&#8230;</string>
+    <string name="ingoto">IN</string>
+    <string name="arrow">ARROW</string>
+    <string name="index">index</string>
+    <string name="save">SAVE</string>
+    <string name="del">DEL</string>
+
+
+    <string-array name="arrayport">
+        <item>RS232&#8211;1</item>
+        <item>RS232&#8211;2</item>
+        <item>RS485</item>
+    </string-array>
+
+    <string-array name="arrayprotocol232">
+        <item>NO</item>
+        <item>DVR</item>
+        <item>POS</item>
+    </string-array>
+
+    <string-array name="arrayprotocoldispatch">
+        <item>NO</item>
+        <item>ALINK</item>
+        <item>AL808</item>
+    </string-array>
+
+    <string-array name="arraybaud">
+        <item>9600</item>
+        <item>19200</item>
+        <item>38400</item>
+        <item>51200</item>
+        <item>57600</item>
+        <item>115200</item>
+    </string-array>
+
+    <string-array name="arrayprotocoltype">
+        <item>NO</item>
+        <item>通达</item>
+        <item>恒舞</item>
+        <item>海梁</item>
+        <item>LED导程牌</item>
+        <item>HW3</item>
+    </string-array>
+
+
+</resources>

@@ -1,0 +1,10 @@
+*.iml
+.gradle/
+local.properties
+captures/
+.idea/
+build/
+*/build/
+.DS_Store
+debug.keystore
+LHXYSD.jks

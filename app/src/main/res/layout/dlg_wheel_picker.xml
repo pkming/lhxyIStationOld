@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="all"
+    android:background="@color/c_ffffff">
+
+    <RelativeLayout
+        android:id="@+id/rlConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/c_ffffff">
+
+        <TextView
+            android:id="@+id/tvWheelTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:textColor="@color/c_000000"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvConfirm"
+            android:layout_width="@dimen/d_100"
+            android:layout_height="@dimen/d_52"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/d_20"
+            android:layout_marginTop="@dimen/d_6"
+            android:layout_marginBottom="@dimen/d_6"
+            android:background="@drawable/btn_confirm_bg"
+            android:gravity="center"
+            android:text="@string/confirm"
+            android:textColor="@color/c_000000"
+            android:textSize="22sp" />
+
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/vWheelLins"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_1"
+        android:layout_below="@id/rlConfirm"
+        android:background="@color/c_8a8a8a" />
+
+    <com.aigestudio.wheelpicker.WheelPicker
+        android:id="@+id/wPicker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/vWheelLins"
+        app:wheel_atmospheric="true"
+        app:wheel_curved="false"
+        app:wheel_cyclic="false"
+        app:wheel_item_text_color="@color/c_515151"
+        app:wheel_item_text_size="28sp"
+        app:wheel_selected_item_text_color="@color/c_000000" />
+
+    <!--<com.aigestudio.wheelpicker.widgets.WheelDatePicker-->
+    <!--android:id="@+id/wDatePicker"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_below="@id/wPicker"-->
+    <!--android:background="@color/c_ffffff" />-->
+
+
+</RelativeLayout>

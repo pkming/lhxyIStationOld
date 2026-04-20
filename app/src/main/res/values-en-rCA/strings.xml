@@ -1,0 +1,361 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">K80</string>
+
+    <string name="menu_title">Menú</string>
+    <string name="login_title">Desembarco</string>
+    <string name="line_choice_title">Línea</string>
+    <string name="sysinfo_title">Información del sistema</string>
+    <string name="systemsetup_title">Configuración del sistema</string>
+    <string name="sitelearn_title">Sitio Estudiar</string>
+    <string name="filemanage_title">Gestión de documentos</string>
+    <string name="voicecall_title">Teléfono</string>
+    <string name="dispatchcenter_title">Despachar</string>
+    <string name="infobrows_title">Información</string>
+
+    <string name="line_not_tip">Ninguna Línea~</string>
+    <string name="line_line_name">Línea Nombre</string>
+    <string name="line_line_info">DIR&#160;&#160;&#160;&#160;START→END</string>
+    <string name="line_line_attribute">Atributo</string>
+    <string name="line_line_switch_suc">Cambio de línea</string>
+
+    <string name="infobrows_not_tip">Ninguna INFO~</string>
+
+    <string name="main_newspaper_station">Sitio</string>
+    <string name="main_repeat">Repetir</string>
+    <string name="main_switch">Alternar</string>
+    <string name="main_cease">STOP</string>
+    <string name="main_dvr">DVR</string>
+    <string name="main_dvr_value">DVR:%1$s</string>
+    <string name="main_cms_value">CMS:%1$s</string>
+    <string name="main_wifi_value">WIFI:%1$s</string>
+    <string name="main_4g_value">4G:%1$s</string>
+    <string name="main_gps_value">GPS:%1$s</string>
+    <string name="main_lan_value">NET:%1$s</string>
+    <string name="main_message_view">INFO\nVer</string>
+    <string name="main_scheduling_query">SCH</string>
+    <string name="main_menu"> Menú</string>
+    <string name="main_speed">Límite</string>
+    <string name="main_velocity">Velocidad</string>
+    <string name="main_no_start">NO.Punto</string>
+    <string name="main_no_end">NO.Meta</string>
+    <string name="main_no">NO.%1$s</string>
+    <string name="main_home_station">CURR:</string>
+    <string name="main_leave_for">TERM:</string>
+    <string name="main_next_station">NEXT:</string>
+    <string name="main_mittertor">MIDDLE</string>
+    <string name="main_backingup">Espalda</string>
+    <string name="main_dlg_terminal_authorization">terminal authorization</string>
+    <string name="main_dlg_author_name">Nombre</string>
+    <string name="main_dlg_author_name_hint">Sólo Nombre</string>
+    <string name="main_dlg_author_ip">IP</string>
+    <string name="main_dlg_author_ip_vluae">39.104.66.194:8081</string>
+    <string name="main_dlg_author_ip_hint">SUCH(192.168.0.1:8080)</string>
+    <string name="main_dlg_author_user">Usuario</string>
+    <string name="main_dlg_author_user_hint">Usuario</string>
+    <string name="main_dlg_author_user_ip_tip">El nombre o la dirección del terminal no puede estar vacío</string>
+    <string name="main_dlg_author_ip_errer_tip">IP ERR</string>
+    <string name="main_dlg_author_suss">éxito.</string>
+    <string name="main_dlg_author_errer_tip">Conclusión</string>
+    <string name="main_dlg_author_ip_value">%1$s:%2$s</string>
+    <string name="main_dividing_line">DIV_LINE</string>
+    <string name="main_bus_icon">VCH_ICON</string>
+    <string name="main_speed_company">km/h</string>
+    <string name="main_paycard_tip">Importar los recursos del sitio!</string>
+
+    <string name="keyboard_quit">ESC</string>
+    <string name="keyboard_open_door">Abrir Video</string>
+    <string name="keyboard_reversing">Reversa Video</string>
+    <string name="keyboard_close_video">Cerrar Video</string>
+    <string name="keyboard_f1">F1</string>
+    <string name="keyboard_f2">F2</string>
+    <string name="keyboard_f3">F3</string>
+    <string name="keyboard_f4">F4</string>
+    <string name="keyboard_f5">F5</string>
+    <string name="keyboard_f6">F6</string>
+    <string name="keyboard_f7">F7</string>
+    <string name="keyboard_f8">F8</string>
+    <string name="keyboard_f9">F9</string>
+    <string name="keyboard_f0">F0</string>
+    <string name="keyboard_down">↓</string>
+    <string name="keyboard_upward">↑</string>
+    <string name="keyboard_esc">ESC</string>
+
+    <string name="dvr_keyboard_esc">ESC</string>
+    <string name="dvr_keyboard_del">DEL</string>
+    <string name="dvr_keyboard_ent">ENT</string>
+    <string name="dvr_keyboard_m">M</string>
+    <string name="dvr_keyboard_back">返&#160;&#160;回</string>
+    <string name="dvr_keyboard_number1">1</string>
+    <string name="dvr_keyboard_number2">2</string>
+    <string name="dvr_keyboard_number3">3</string>
+    <string name="dvr_keyboard_number4">4</string>
+    <string name="dvr_keyboard_number5">5</string>
+    <string name="dvr_keyboard_number6">6</string>
+    <string name="dvr_keyboard_number7">7</string>
+    <string name="dvr_keyboard_number8">8</string>
+    <string name="dvr_keyboard_number9">9</string>
+    <string name="dvr_keyboard_number0">0</string>
+    <string name="dvr_keyboard_left">←</string>
+    <string name="dvr_keyboard_right">→</string>
+    <string name="dvr_keyboard_down">↓</string>
+    <string name="dvr_keyboard_upward">↑</string>
+
+    <string name="main_line_en">SER.%1$s</string>
+    <string name="main_driver">DRIVER：\n%1$s</string>
+    <string name="main_planned_time"><Data>NO.%1$s<![CDATA[ <br/>]]>TIME<![CDATA[ <br/><font color="#ffffff">%2$s</font> ]]></Data></string>
+
+    <string name="login_user_hint">Usuario</string>
+    <string name="login_user">Usuario</string>
+    <string name="login_user_txt">admin</string>
+    <string name="login_pwd_hint">Contraseña</string>
+    <string name="login_pwd">PWD</string>
+    <string name="login_but_name">Desembarco</string>
+    <string name="login_notnull_hint">Los números de cuenta y las contraseñas no pueden estar vacíos</string>
+    <string name="login_error_hint">Número de cuenta o contraseña incorrectos.</string>
+    <string name="login_notnull_hint1">La contraseña no está vacía</string>
+    <string name="login_error_hint1">Contraseña ERROR</string>
+
+    <string name="menu_line_selection">Línea Elección</string>
+    <string name="menu_site_learning">Estación Estudiar</string>
+    <string name="menu_file_management">Documentación Gestión</string>
+    <string name="menu_system_set">Sistema Configuración</string>
+    <string name="menu_voice_call">Llamada</string>
+    <string name="menu_dispatching_center">SCH CENTER</string>
+    <string name="menu_info_browsing">INFO</string>
+    <string name="menu_system_information">Sistema INFO</string>
+
+    <string name="sys_info_version">VER_INFO</string>
+    <string name="sys_info_network">NET_INFO</string>
+    <string name="sys_info_hardware_version">HARD_VER</string>
+    <string name="sys_info_software_version">SOFT_VER</string>
+    <string name="sys_info_gps">GPS</string>
+    <string name="sys_info_lan">LAN</string>
+    <string name="sys_info_wifi">WIFI</string>
+    <string name="sys_info_4g">4G</string>
+    <string name="sys_info_server1">SERVER_1</string>
+    <string name="sys_info_server2">SERVER_2</string>
+
+    <string name="version_hardware">HARD_VER：%1$s</string>
+    <string name="version_software_number">DATA_VER：%1$s</string>
+    <string name="version_software_name">NAME_VER：%1$s</string>
+
+    <string name="basic_setup_newspaper">Estación</string>
+    <string name="basic_setup_network">Red</string>
+    <string name="basic_setup_serial_port">Exterior</string>
+    <string name="basic_setup_tts">TTS</string>
+    <string name="basic_setup_language">Idiomas</string>
+    <string name="basic_setup_other">Otros</string>
+    <string name="basic_setup_wireless">Inalámbrico</string>
+
+    <string name="basic_newspaper_innervolume">IN_VOL</string>
+    <string name="basic_newspaper_outvolume">OUT_VOL</string>
+    <string name="basic_newspaper_attribute">Línea Atributo</string>
+    <string name="basic_newspaper_attribute_open">NORMAL</string>
+    <string name="basic_newspaper_attribute_loop">Círculo</string>
+    <string name="basic_newspaper_attribute_anti">Espalda</string>
+    <string name="basic_newspaper_angle">ángulo</string>
+    <string name="close">Cerrar</string>
+    <string name="open">Abrir</string>
+    <string name="basic_newspaper_dialect">Hablar LOCAL</string>
+    <string name="basic_newspaper_english">Hablar Inglés</string>
+    <string name="basic_newspaper_external">Afuera Voz</string>
+    <string name="basic_newspaper_point">Reloj</string>
+    <string name="basic_newspaper_overtone">Velocidad</string>
+    <string name="basic_tts_switch">TTS_VOL</string>
+    <string name="basic_tts_shouting">MIC_VOL</string>
+    <string name="basic_tts_dispatch">SCH_VOL</string>
+
+    <string name="language_auto">AUTO</string>
+    <string name="language_cn">简体中文</string>
+    <string name="language_traditional">繁體中文</string>
+    <string name="language_en">EN</string>
+    <string name="language_ko">KO</string>
+    <string name="language_es">ES</string>
+    <string name="language_tip">Reiniciar sistema.</string>
+
+    <string name="file_import">IMPORT</string>
+    <string name="file_export">EXPORT</string>
+    <string name="file_udisk_upgrade">UDISK Ascensos</string>
+    <string name="file_import_btn">IMPORT</string>
+    <string name="file_export_btn">EXPORT</string>
+    <string name="file_upgrade_btn">Ascensos</string>
+    <string name="file_import_tip">Archivo de la terminal de importación?</string>
+    <string name="file_export_tip">Archivo de salida confirmado?</string>
+    <string name="file_upgrade_tip">Escalar vt APP?</string>
+    <string name="file_upgrade_find">Apk Documentación：%1$s</string>
+    <string name="file_import_load_tip">Importar datos de la estación de información, por favor no haga otras operaciones&#8230;</string>
+    <string name="file_export_load_tip">Exportar datos de la estación de noticias, por favor no haga otras operaciones&#8230;</string>
+    <string name="file_upgrade_load_tip">Está actualizando la App. Por favor, no haga otra operación&#8230;</string>
+    <string name="file_import_complete_suss">Introduzca el archivo de la estación. Saque la memoria, por favor.</string>
+    <string name="file_import_complete_fail">Archivo de la terminal de importación fallido！</string>
+    <string name="file_import_complete_fail1">No se ha comprobado ningún archivo de terminal de importación！</string>
+    <string name="file_export_complete_suss">Saque los archivos de la estación, por favor.</string>
+    <string name="file_export_complete_fail">Archivo de salida fallido, por favor pruebe de nuevo！</string>
+    <string name="file_export_complete_fail1">No hay forma de sacar la memoria！</string>
+
+    <string name="port_port_choice">UART</string>
+    <string name="port_protocol">Acuerdo</string>
+    <string name="port_protocol_hint">Acuerdo</string>
+    <string name="port_number_hint">UART NO.</string>
+    <string name="port_baud">BAUD</string>
+    <string name="port_baud_hint">BAUD</string>
+    <string name="port_port2321">UART：RS232&#8211;1</string>
+    <string name="port_port2322">UART：RS232&#8211;2</string>
+    <string name="port_port485">UART：RS485</string>
+    <string name="port_send_explain">TEST DATA</string>
+    <string name="port_send">SEND</string>
+    <string name="port_send_data_type">TYPE</string>
+    <string name="port_send_hint">TEST</string>
+    <string name="port_send_but_hint">OPEN</string>
+    <string name="port_ok_tip">OK?</string>
+    <string name="port_ok">Modificar con éxito！</string>
+
+    <string name="location_longitude">LON</string>
+    <string name="location_latitude">LAT</string>
+    <string name="location_speed">Velocidad</string>
+    <string name="location_angle">ángulo</string>
+
+    <string name="collection_site_learn">Estación Estudiar</string>
+    <string name="collection_line">Línea</string>
+    <string name="collection_line_hint">Línea</string>
+    <string name="collection_line_wp_hint">Línea</string>
+    <string name="collection_site_name">STA Nombre</string>
+    <string name="collection_order_number">NO.</string>
+    <string name="collection_number">NO.</string>
+    <string name="collection_site_name_hint">STA</string>
+    <string name="collection_site_name_wp_hint">STA</string>
+    <string name="collection_line_direction">DIR</string>
+    <string name="collection_direction_upstream">Arriba</string>
+    <string name="collection_direction_down">Bajar</string>
+    <string name="collection_select_direction">DIR</string>
+    <string name="collection_other">Otros Estudiar</string>
+    <string name="collection_attribute">STA Atributo</string>
+    <string name="collection_attribute_hint">STA Atributo </string>
+    <string name="collection_attribute_wp_hint">STA Atributo </string>
+    <string name="collection_dlg_msg">Si el sitio está seguro de aprender, si modificará los atributos del sitio?</string>
+    <string name="collection_tip">Sin atributos del sitio, no se puede aprender</string>
+    <string name="collection_tip1">No hay ninguna ruta que aprender</string>
+    <string name="collection_tip2">Seleccione primero el nombre de la línea</string>
+
+    <string name="voice_call_ip">IP</string>
+    <string name="voice_call_state">STATE:</string>
+    <string name="voice_call_ip_hint">PHONE IP(SUCH AS:192.168.0.1)</string>
+    <string name="voice_call_connect_but">CONNECT</string>
+    <string name="voice_call_disconnect_txt">BREAK</string>
+
+    <string name="dispatch_center_attendance">DRIVER</string>
+    <string name="dispatch_center_dispatch">SCHEDULE</string>
+    <string name="dispatch_center_goto_signin">GOTO</string>
+    <string name="dispatch_center_gooff_signin">GOOFF</string>
+    <string name="dispatch_center_signin">SIGN</string>
+    <string name="dispatch_center_card_number">CARD NO.:</string>
+    <string name="dispatch_center_name">NAME:</string>
+    <string name="dispatch_center_operation">JION</string>
+    <string name="dispatch_center_request_charging">CHARGING</string>
+    <string name="dispatch_center_vehicle_failure">FAULT</string>
+    <string name="dispatch_center_exit_operation">EXIT</string>
+
+    <string name="wireless_setup">Pulse en la página del sistema</string>
+
+    <string name="collection_site_gps">Estación GPS</string>
+    <string name="collection_current_gps">Presente GPS</string>
+
+    <string name="network_dispatch_platform_set">SCHEDULE SERVER</string>
+    <string name="network_long_interval">HEART</string>
+    <string name="network_long_interval_hint">HEART</string>
+    <string name="network_info_interval">INFO</string>
+    <string name="network_id">ID</string>
+    <string name="network_id_hint">ID</string>
+    <string name="network_info_interval_hint">INFO</string>
+    <string name="network_adwords_set">FILE SERVER</string>
+    <string name="network_adwords_ip">IP</string>
+    <string name="network_adwords_ip_hint">IP</string>
+    <string name="network_adwords_port">PORT</string>
+    <string name="network_adwords_port_hint">PORT</string>
+    <string name="network_adwords_interval">INTERVAL</string>
+    <string name="network_adwords_interval_hint">INTERVAL</string>
+    <string name="network_errer_tip">ERR.</string>
+    <string name="network_dialog_tip">¿Está seguro de cambiar la información de configuración de red?Si la modificación funciona, necesita reiniciar el dispositivo.</string>
+    <string name="network_dialog_ok_tip">¡Corrección exitosa!La modificación requiere un reinicio.</string>
+    <string name="network_adwords_user">Usuario</string>
+    <string name="network_adwords_user_hint">Usuario</string>
+    <string name="network_adwords_switch">Servidor de archivo</string>
+    <string name="network_company">s</string>
+
+    <string name="newspaper_ok">Modificar con éxito！</string>
+    <string name="newspaper_ok_tip">Está seguro de que ha modificado la información de configuración？</string>
+
+    <string name="tts_ok_tip">Confirma la modificación de la información？</string>
+    <string name="tts_ok">Modificar con éxito！</string>
+
+    <string name="other_ok_tip">¿Está seguro de cambiar la información de configuración?</string>
+
+    <string name="collection_save">Guardar</string>
+
+    <string name="paycard_fail">Fracaso</string>
+    <string name="paycard_suss">éxito</string>
+
+    <string name="confirm">Seguro</string>
+    <string name="cancel">Cancelar</string>
+    <string name="affirm"> Guardar </string>
+    <string name="restart">Reiniciar</string>
+    <string name="upstream">Arriba</string>
+    <string name="down">Bajar</string>
+    <string name="unconnected">UNCON</string>
+    <string name="connected">CON</string>
+    <string name="invalid">UNCON</string>
+    <string name="nosignal">UNCON</string>
+    <string name="effective">OK</string>
+    <string name="wtrongest">OK</string>
+    <string name="stronger">OK</string>
+    <string name="weaker">OK</string>
+    <string name="weak">OK</string>
+    <string name="notopened">NO</string>
+    <string name="undetected">NUll</string>
+    <string name="dateformat">yyyy.MM.dd. HH:mm:ss</string>
+
+    <string name="loading">Loading&#8230;</string>
+    <string name="ingoto">En</string>
+    <string name="arrow">Flecha</string>
+    <string name="index">Índice</string>
+    <string name="save">Guardar</string>
+    <string name="del">DEL</string>
+
+
+    <string-array name="arrayport">
+        <item>RS232&#8211;1</item>
+        <item>RS232&#8211;2</item>
+        <item>RS485</item>
+    </string-array>
+
+    <string-array name="arrayprotocol232">
+        <item>NO</item>
+        <item>DVR</item>
+        <item>POS</item>
+    </string-array>
+
+    <string-array name="arrayprotocoldispatch">
+        <item>NO</item>
+        <item>ALINK</item>
+        <item>AL808</item>
+    </string-array>
+
+    <string-array name="arraybaud">
+        <item>9600</item>
+        <item>19200</item>
+        <item>38400</item>
+        <item>51200</item>
+        <item>57600</item>
+        <item>115200</item>
+    </string-array>
+
+    <string-array name="arrayprotocoltype">
+        <item>NO</item>
+        <item>通达</item>
+        <item>恒舞</item>
+        <item>海梁</item>
+        <item>LED导程牌</item>
+        <item>HW3</item>
+    </string-array>
+
+</resources>

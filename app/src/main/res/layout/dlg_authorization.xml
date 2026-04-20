@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/d_10"
+    android:layout_marginRight="@dimen/d_10"
+    android:background="@drawable/dialog_bg"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/d_16"
+        android:gravity="center"
+        android:text="@string/main_dlg_terminal_authorization"
+        android:textColor="@color/c_000000"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_44"
+        android:layout_marginTop="@dimen/d_20"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/d_30"
+            android:text="@string/main_dlg_author_name"
+            android:textColor="@color/c_000000"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/etAuthorName"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:inputType="text"
+            android:layout_marginLeft="@dimen/d_20"
+            android:layout_marginRight="@dimen/d_30"
+            android:background="@drawable/edittext_black_bg"
+            android:hint="@string/main_dlg_author_name_hint"
+            android:autofillHints="@string/main_dlg_author_name_hint"
+            android:paddingLeft="@dimen/d_10"
+            android:paddingRight="@dimen/d_0"
+            android:textColor="@color/c_000000"
+            android:textColorHint="@color/c_808080"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_44"
+        android:layout_marginTop="@dimen/d_20"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/d_30"
+            android:text="@string/main_dlg_author_ip"
+            android:textColor="@color/c_000000"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/etAuthorIp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/d_20"
+            android:layout_marginRight="@dimen/d_30"
+            android:inputType="textPostalAddress"
+            android:background="@drawable/edittext_black_bg"
+            android:hint="@string/main_dlg_author_ip_hint"
+            android:autofillHints="@string/main_dlg_author_ip_hint"
+            android:text="@string/main_dlg_author_ip_vluae"
+            android:paddingLeft="@dimen/d_10"
+            android:paddingRight="@dimen/d_0"
+            android:textColor="@color/c_000000"
+            android:textColorHint="@color/c_808080"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_44"
+        android:layout_marginTop="@dimen/d_20"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/d_30"
+            android:text="@string/main_dlg_author_user"
+            android:textColor="@color/c_000000"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/etAuthorUser"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/d_20"
+            android:layout_marginRight="@dimen/d_30"
+            android:inputType="text"
+            android:background="@drawable/edittext_black_bg"
+            android:hint="@string/main_dlg_author_user_hint"
+            android:autofillHints="@string/main_dlg_author_user_hint"
+            android:paddingLeft="@dimen/d_10"
+            android:paddingRight="@dimen/d_0"
+            android:textColor="@color/c_000000"
+            android:textColorHint="@color/c_808080"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_1px"
+        android:layout_marginTop="@dimen/d_20"
+        android:background="@color/c_000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_50"
+        android:layout_marginLeft="@dimen/d_16"
+        android:layout_marginRight="@dimen/d_16"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/butCancel"
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:text="@string/cancel"
+            android:textColor="@color/c_0077ff"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="@dimen/d_1px"
+            android:layout_height="match_parent"
+            android:background="@color/c_000000" />
+
+        <Button
+            android:id="@+id/butOk"
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:text="@string/confirm"
+            android:textColor="@color/c_0077ff"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

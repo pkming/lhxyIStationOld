@@ -1,0 +1,265 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">K80</string>
+
+    <string name="menu_title">메뉴</string>
+    <string name="login_title">로그인</string>
+    <string name="line_choice_title">선로선택</string>
+    <string name="sysinfo_title">시스템정보</string>
+    <string name="systemsetup_title">시스템설정</string>
+    <string name="sitelearn_title">사이트공부</string>
+    <string name="filemanage_title">파일관리</string>
+    <string name="voicecall_title">음성통화</string>
+    <string name="dispatchcenter_title">조절센터</string>
+    <string name="infobrows_title">정보탐색</string>
+
+    <string name="line_not_tip">선로선택없음~</string>
+    <string name="line_line_name">선로이름</string>
+    <string name="line_line_info">방향&#160;&#160;&#160;&#160;출발점→종착역</string>
+    <string name="line_line_attribute">선로속성</string>
+
+    <string name="infobrows_not_tip">정보없음~</string>
+
+    <string name="main_newspaper_station">신문소</string>
+    <string name="main_repeat">중복</string>
+    <string name="main_switch">전환</string>
+    <string name="main_cease">멈추다</string>
+    <string name="main_dvr">DVR</string>
+    <string name="main_message_view">News\nSee</string>
+    <string name="main_scheduling_query">Scheduling\nQuery</string>
+    <string name="main_menu">메뉴</string>
+    <string name="main_speed">제한속도</string>
+    <string name="main_velocity">현재속도</string>
+    <string name="main_no_start">NO.출발점</string>
+    <string name="main_no_end">NO.종착역</string>
+    <string name="main_no">NO.제%1$s역</string>
+    <string name="main_home_station">본역:</string>
+    <string name="main_leave_for">가다:</string>
+    <string name="main_next_station">하역:</string>
+
+    <string name="keyboard_quit">물러나다</string>
+    <string name="keyboard_open_door">문열어영상</string>
+    <string name="keyboard_reversing">후진비디오</string>
+    <string name="keyboard_close_video">영상닫기</string>
+
+    <string name="main_line_en">SER.%1$s</string>
+    <string name="main_driver">운전사：%1$s</string>
+    <string name="main_planned_time"><Data>제%1$s줄<![CDATA[ <br/>]]>계획시간<![CDATA[ <br/><font color="#ffffff">%2$s</font> ]]></Data></string>
+
+    <string name="login_user_hint">로그인계정을입력하십시오</string>
+    <string name="login_pwd_hint">로그인비밀번호를입력하십시오</string>
+    <string name="login_but_name">로그인</string>
+    <string name="login_notnull_hint">계좌와비밀번호를비울수없습니다</string>
+    <string name="login_error_hint">입력한계좌또는비밀번호가맞지않습니다</string>
+    <string name="login_notnull_hint1">계좌와비밀번호를비울수없습니다</string>
+    <string name="login_error_hint1">입력한비밀번호가맞지않습니다</string>
+
+    <string name="menu_line_selection">선로선택</string>
+    <string name="menu_site_learning">사이트공부</string>
+    <string name="menu_file_management">파일관리</string>
+    <string name="menu_system_set">시스템설정</string>
+    <string name="menu_voice_call">음성통화</string>
+    <string name="menu_dispatching_center">조절센터</string>
+    <string name="menu_info_browsing">정보탐색</string>
+    <string name="menu_system_information">시스템정보</string>
+
+    <string name="sys_info_version">버전정보</string>
+    <string name="sys_info_network">네트워크정보</string>
+    <string name="sys_info_hardware_version">하드웨어버전</string>
+    <string name="sys_info_software_version">소프트웨어버전</string>
+    <string name="sys_info_gps">GPS</string>
+    <string name="sys_info_lan">LAN</string>
+    <string name="sys_info_wifi">WIFI</string>
+    <string name="sys_info_4g">4G</string>
+    <string name="sys_info_server1">서버1</string>
+    <string name="sys_info_server2">서버2</string>
+
+    <string name="version_hardware">현재버전：%1$s</string>
+    <string name="version_software_number">현재디지털버전：%1$s</string>
+    <string name="version_software_name">현재이름버전：%1$s</string>
+
+    <string name="basic_setup_newspaper">신문소설정</string>
+    <string name="basic_setup_network">네트워크설정</string>
+    <string name="basic_setup_serial_port">외부설정</string>
+    <string name="basic_setup_tts">TTS설정</string>
+    <string name="basic_setup_language">언어설정</string>
+    <string name="basic_setup_other">기타설정</string>
+    <string name="basic_setup_wireless">무선네트워크</string>
+
+    <string name="basic_newspaper_innervolume">차내볼륨</string>
+    <string name="basic_newspaper_outvolume">차외음량</string>
+    <string name="basic_newspaper_attribute">선로속성</string>
+    <string name="basic_newspaper_attribute_open">반열하다</string>
+    <string name="basic_newspaper_attribute_loop">고리선</string>
+    <string name="basic_newspaper_attribute_anti">반란을막다</string>
+    <string name="basic_newspaper_angle">각도열지여부</string>
+    <string name="close">닫다</string>
+    <string name="open">열다</string>
+    <string name="basic_newspaper_dialect">방언방송여부</string>
+    <string name="basic_newspaper_english">영문방송여부</string>
+    <string name="basic_newspaper_external">개외음여부</string>
+    <string name="basic_newspaper_point">시정각시제시여부</string>
+    <string name="basic_newspaper_overtone">과속음을보고할지여부</string>
+    <string name="basic_tts_switch">TTS신문소여부</string>
+    <string name="basic_tts_shouting">소리소리</string>
+    <string name="basic_tts_dispatch">음량을조절하다</string>
+
+    <string name="language_auto">자발적으로</string>
+    <string name="language_cn">중국어</string>
+    <string name="language_traditional">중국어번체</string>
+    <string name="language_en">영문</string>
+    <string name="language_ko">한글</string>
+    <string name="language_es">ES</string>
+    <string name="language_tip">소프트웨어언어바꾸기？</string>
+
+    <string name="file_import">파일가져오기</string>
+    <string name="file_export">파일내보내기</string>
+    <string name="file_udisk_upgrade">U디스크업그레이드</string>
+    <string name="file_import_btn">가져오다</string>
+    <string name="file_export_btn">내보내다 </string>
+    <string name="file_upgrade_btn">업그레이드 </string>
+
+    <string name="port_port_choice">직렬</string>
+    <string name="port_protocol">프로토콜</string>
+    <string name="port_protocol_hint">사용프로토콜을선택하십시오</string>
+    <string name="port_number_hint">사용직렬번호선택</string>
+    <string name="port_baud">파특률</string>
+    <string name="port_baud_hint">사용된보특률을선택하십시오</string>
+    <string name="port_port2321">직렬：RS232&#8211;1</string>
+    <string name="port_port2322">직렬：RS232&#8211;2</string>
+    <string name="port_port485">직렬：RS485</string>
+    <string name="port_send_explain">테스트직렬연결장치데이터</string>
+    <string name="port_send">발송하다</string>
+    <string name="port_send_data_type">데이터형식보내기</string>
+    <string name="port_send_hint">테스트데이터를입력하십시오</string>
+    <string name="port_send_but_hint">직렬스위치를열어주세요.</string>
+    <string name="port_ok_tip">설정정보를변경할수있습니까?성공을수정한후에는장치를재개해야효력이발생할수있다</string>
+    <string name="port_ok">수정성공！</string>
+
+    <string name="location_longitude">경도</string>
+    <string name="location_latitude">위도</string>
+    <string name="location_speed">속도</string>
+    <string name="location_angle">방향각</string>
+
+    <string name="collection_site_learn">사이트수집</string>
+    <string name="collection_line">선로이름</string>
+    <string name="collection_line_hint">선로선택</string>
+    <string name="collection_line_wp_hint">선로선택</string>
+    <string name="collection_site_name">사이트이름</string>
+    <string name="collection_order_number">정류장</string>
+    <string name="collection_number">번호</string>
+    <string name="collection_site_name_hint">사이트선택</string>
+    <string name="collection_site_name_wp_hint">사이트선택</string>
+    <string name="collection_line_direction">선로방향</string>
+    <string name="collection_direction_upstream">상행</string>
+    <string name="collection_direction_down">하행</string>
+    <string name="collection_select_direction">선로방향선택</string>
+    <string name="collection_other">기타채집</string>
+    <string name="collection_attribute">사이트속성</string>
+    <string name="collection_attribute_hint">사이트속성선택</string>
+    <string name="collection_attribute_wp_hint">사이트속성선택</string>
+
+    <string name="voice_call_ip">IP</string>
+    <string name="voice_call_state">상태:</string>
+    <string name="voice_call_ip_hint">통화IP입력해주세요(如:192.168.0.1)</string>
+    <string name="voice_call_connect_but">연결</string>
+    <string name="voice_call_disconnect_txt">끊다</string>
+
+    <string name="dispatch_center_attendance">운전사근무</string>
+    <string name="dispatch_center_dispatch">조절</string>
+    <string name="dispatch_center_goto_signin">출근하다</string>
+    <string name="dispatch_center_gooff_signin">퇴근</string>
+    <string name="dispatch_center_signin">도착하다</string>
+    <string name="dispatch_center_card_number">카드:</string>
+    <string name="dispatch_center_name">이름:</string>
+    <string name="dispatch_center_operation">운영에가입하다</string>
+    <string name="dispatch_center_request_charging">요청충전</string>
+    <string name="dispatch_center_vehicle_failure">차량고장</string>
+    <string name="dispatch_center_exit_operation">운영을탈퇴하다</string>
+
+    <string name="wireless_setup">시스템페이지설정누르기</string>
+
+    <string name="collection_site_gps">사이트GPS</string>
+    <string name="collection_current_gps">실시간GPS</string>
+
+    <string name="network_dispatch_platform_set">버스조정플랫폼서버설정</string>
+    <string name="network_long_interval">가슴이뛰다</string>
+    <string name="network_long_interval_hint">심박수간격입력</string>
+    <string name="network_info_interval">정보간격</string>
+    <string name="network_info_interval_hint">정보간격입력</string>
+    <string name="network_adwords_set">파일업데이트서버설정</string>
+    <string name="network_adwords_ip">IP</string>
+    <string name="network_adwords_ip_hint">연결된IP를입력하십시오</string>
+    <string name="network_adwords_port">포트</string>
+    <string name="network_adwords_port_hint">연결포트입력</string>
+    <string name="network_adwords_interval">인터페이스호출간격</string>
+    <string name="network_adwords_interval_hint">인터페이스호출간격입력</string>
+    <string name="network_errer_tip">네트워크에모든입력상자를비울수없습니다.</string>
+    <string name="network_dialog_tip">네트워크설정정보를수정하시겠습니까?성공을수정한후에는장치를재개해야효력이발생할수있다.</string>
+    <string name="network_dialog_ok_tip">수정성공!수정후에는재개해야효력이생긴다.</string>
+
+    <string name="newspaper_ok">수정성공！</string>
+    <string name="newspaper_ok_tip">수정신문소설정정보확인？</string>
+
+    <string name="tts_ok_tip">TTS설정정보수정？</string>
+    <string name="tts_ok">수정성공！</string>
+
+    <string name="other_ok_tip">설정정보수정확인？</string>
+
+    <string name="collection_save">보존하다</string>
+
+    <string name="confirm">확정</string>
+    <string name="cancel">취소</string>
+    <string name="affirm">확정</string>
+    <string name="restart">재개하다</string>
+    <string name="upstream">상행</string>
+    <string name="down">하행</string>
+    <string name="unconnected">연결되지않음</string>
+    <string name="connected">연결됨</string>
+    <string name="invalid">무효</string>
+    <string name="nosignal">무신호</string>
+    <string name="effective">유효하다</string>
+    <string name="wtrongest">최강</string>
+    <string name="stronger">강하다</string>
+    <string name="weaker">약하다</string>
+    <string name="weak">미약하다</string>
+    <string name="notopened">열수없음</string>
+    <string name="undetected">미검사</string>
+    <string name="dateformat">yyyy년MM달dd일 HH:mm:ss</string>
+
+    <string-array name="arrayport">
+        <item>RS232&#8211;1</item>
+        <item>RS232&#8211;2</item>
+        <item>RS485</item>
+    </string-array>
+
+    <string-array name="arrayprotocol232">
+        <item>없다</item>
+        <item>DVR</item>
+        <item>POS</item>
+    </string-array>
+
+    <string-array name="arrayprotocoldispatch">
+        <item>없다</item>
+        <item>ALINK</item>
+        <item>AL808</item>
+    </string-array>
+
+    <string-array name="arraybaud">
+        <item>9600</item>
+        <item>19200</item>
+        <item>38400</item>
+        <item>51200</item>
+        <item>57600</item>
+        <item>115200</item>
+    </string-array>
+
+    <string-array name="arrayprotocoltype">
+        <item>없다</item>
+        <item>통달하다</item>
+        <item>항무</item>
+        <item>해양</item>
+        <item>LED프로그래밍판</item>
+        <item>HW3</item>
+    </string-array>
+
+</resources>

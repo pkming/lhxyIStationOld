@@ -1,0 +1,128 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.greenrobot.greendao' // apply plugin
+
+def generatedBundledAssetsDir = new File(buildDir, 'generated/bundled-assets')
+def bundledStationResourceFile = rootProject.file('../IStationDevice-Android11/docs/SourceFile.zip')
+
+android {
+    compileSdkVersion 27
+    buildToolsVersion '27.0.2'
+
+    sourceSets {
+        main {
+            assets.srcDirs += generatedBundledAssetsDir
+        }
+    }
+
+    packagingOptions {
+        exclude 'META-INF/rxjava.properties'
+        // ... and any other excludes go here
+    }
+    defaultConfig {
+        applicationId "com.lhxy.istationdevice"
+        minSdkVersion 15
+        targetSdkVersion 27
+        versionCode 22
+        versionName "22.0"
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        multiDexEnabled true
+        vectorDrawables.useSupportLibrary = true
+        javaCompileOptions { annotationProcessorOptions { includeCompileClasspath = true } }
+    }
+    signingConfigs {
+        cvteConfig {
+            storeFile rootProject.file('debug.keystore')
+            storePassword "12345678"
+            keyAlias "androiddebugkey"
+            keyPassword "12345678"
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.cvteConfig
+            minifyEnabled false
+            //这句不用改，原来是什么就什么
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+//            proguardFiles 'proguard.cfg'
+        }
+        debug {
+            signingConfig signingConfigs.cvteConfig
+        }
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        // Or, if you prefer, you can continue to check for errors in release builds,
+        // but continue the build even when errors are found:
+        abortOnError false
+    }
+
+    //开启Java1.8 能够使用lambda表达式
+    compileOptions{
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+greendao {
+    schemaVersion 6
+    daoPackage 'com.lhxy.istationdevice.greendao.gen'
+    targetGenDir 'src/main/java'
+}
+
+tasks.matching { it.name == 'greendao' }.all {
+    enabled = false
+}
+
+task prepareBundledStationResources(type: Copy) {
+    onlyIf {
+        bundledStationResourceFile.exists()
+    }
+    from(bundledStationResourceFile)
+    into(new File(generatedBundledAssetsDir, 'station-resources'))
+}
+
+preBuild.dependsOn prepareBundledStationResources
+
+dependencies {
+    compile fileTree(include: ['*.jar'], dir: 'libs')
+    androidTestCompile('com.android.support.test.espresso:espresso-core:2.2.2', {
+        exclude group: 'com.android.support', module: 'support-annotations'
+    })
+
+    debugCompile 'com.squareup.leakcanary:leakcanary-android:1.5'
+    releaseCompile 'com.squareup.leakcanary:leakcanary-android-no-op:1.5'
+    testCompile 'com.squareup.leakcanary:leakcanary-android-no-op:1.5'
+
+    implementation 'com.android.support:appcompat-v7:27.1.0'
+    implementation 'com.android.support.constraint:constraint-layout:1.1.3'
+    testImplementation 'junit:junit:4.12'
+    compile 'com.jakewharton:butterknife:7.0.1'
+    compile 'org.apache.commons:commons-csv:1.5'
+    //retrofit
+    //下面两个是RxJava 和RxAndroid
+    implementation 'com.squareup.retrofit2:retrofit:2.3.0'
+    //    compile 'io.reactivex:rxjava:1.1.0'
+    //    compile 'io.reactivex:rxandroid:1.1.0'
+    implementation 'io.reactivex.rxjava2:rxandroid:2.0.1'
+    implementation 'io.reactivex.rxjava2:rxjava:2.1.6'
+    implementation 'com.squareup.retrofit2:converter-gson:2.3.0'
+    compile 'com.squareup.okhttp3:logging-interceptor:3.1.2'
+    implementation 'com.squareup.retrofit2:converter-scalars:2.3.0'
+    //OKHttp
+    compile 'com.squareup.okhttp3:okhttp:3.6.0'
+    //转换器，请求结果转换成Model
+    implementation 'com.squareup.retrofit2:adapter-rxjava2:2.3.0'
+    compile 'org.greenrobot:greendao:3.2.2'
+    // add library
+    compile 'net.zetetic:android-database-sqlcipher:3.5.7'
+    compile 'com.rengwuxian.materialedittext:library:2.1.4'
+    compile 'com.github.k0shk0sh:PermissionHelper:1.0.13'
+    implementation 'com.github.bumptech.glide:glide:4.5.0'
+    compile 'com.android.support:multidex:1.0.0'
+    //    compile files('libs/zip4j_1.3.2.jar')
+    //    compile files('libs/java-unrar-decryption-supported-20120613.jar')
+    implementation project(':WheelPicker')
+    implementation project(':CrashLibrary')
+    implementation files('libs/bugly-4.1.9.2.aar')
+}

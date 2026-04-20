@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lyLoginRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/toolbar" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d_1" android:background="@color/c_ffffff" />
+
+    <RelativeLayout
+        android:id="@+id/rlLoginRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:id="@+id/lyUserName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/d_32"
+            android:layout_marginRight="@dimen/d_32"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/d_20"
+                android:layout_height="@dimen/d_20"
+                android:background="@mipmap/icon_user"
+                android:contentDescription="@string/login_user" />
+
+            <com.rengwuxian.materialedittext.MaterialEditText
+                android:id="@+id/etUserName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/d_4"
+                tools:ignore="all"
+                android:hint="@string/login_user_hint"
+                android:maxLength="11"
+                android:paddingLeft="@dimen/d_4"
+                android:paddingRight="@dimen/d_0"
+                android:textColor="@color/c_ffffff"
+                android:textSize="24sp"
+                app:met_baseColor="@color/c_808080"
+                app:met_clearButton="true"
+                app:met_floatingLabelTextSize="20sp"
+                app:met_floatingLabel="highlight"
+                android:text="@string/login_user_txt"
+                app:met_primaryColor="?colorControlActivated"
+                app:met_singleLineEllipsis="true"
+                app:met_underlineColor="?colorControlActivated" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/lyUserPwd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/lyUserName"
+            android:layout_marginLeft="@dimen/d_32"
+            android:layout_marginRight="@dimen/d_32"
+            android:layout_marginTop="@dimen/d_10"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/d_20"
+                android:layout_height="@dimen/d_20"
+                android:contentDescription="@string/login_pwd"
+                android:background="@mipmap/icon_pwd" />
+
+            <com.rengwuxian.materialedittext.MaterialEditText
+                android:id="@+id/etUserPwd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/d_4"
+                tools:ignore="all"
+                android:hint="@string/login_pwd_hint"
+                android:inputType="numberPassword"
+                android:paddingLeft="@dimen/d_4"
+                android:paddingRight="@dimen/d_0"
+                android:textColor="@color/c_ffffff"
+                android:textSize="24sp"
+                app:met_baseColor="@color/c_808080"
+                app:met_clearButton="true"
+                app:met_floatingLabelTextSize="20sp"
+                app:met_floatingLabel="highlight"
+                app:met_primaryColor="?colorControlActivated"
+                app:met_singleLineEllipsis="true"
+                app:met_underlineColor="?colorControlActivated" />
+
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/butLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/lyUserPwd"
+            android:layout_marginLeft="@dimen/d_32"
+            android:layout_marginRight="@dimen/d_32"
+            android:layout_marginTop="@dimen/d_50"
+            android:background="@drawable/btn_login_bg"
+            android:text="@string/login_but_name"
+            android:textColor="@color/c_000000"
+            android:textSize="24sp" />
+
+    </RelativeLayout>
+
+</LinearLayout>
